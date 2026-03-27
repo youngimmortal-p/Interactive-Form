@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Form</title>
+
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <form id="form">
+
+            <h2>Register</h2>
+
+          
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+                <small class="error-message" id="name-error"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="Enter your email">
+                <small class="error-message" id="email-error"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone" placeholder="Enter your phone number">
+                <small class="error-message" id="phone-error"></small>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+
+                <div class="password-wrapper">
+                    <input type="password" id="password" name="password" placeholder="Enter your password">
+                    <button type="button" id="togglePassword">Show</button>
+                </div>
+
+                <small class="error-message" id="password-error"></small>
+                <small id="password-strength" class="strength-message"></small>
+            </div>
+
+            
+            <button type="submit" id="submitBtn" disabled>Submit</button>
+
+            
+            <p id="success-message"></p>
+
+        </form>
+    </div>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
